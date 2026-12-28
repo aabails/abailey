@@ -6260,3 +6260,28 @@ MOBILE
 .support-list a:focus-visible {
   text-decoration-color: currentColor;
 }
+.tc-help-header p {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tc-help-header + .tc-help-header {
+    margin-top: 60px;
+}
+/* Teen counselling internal links */
+.tc-help-card p a,
+.tc-expect-card p a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.tc-help-card p a:hover,
+.tc-expect-card p a:hover,
+.tc-help-card p a:focus-visible,
+.tc-expect-card p a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    opacity: 0.8;
+}
